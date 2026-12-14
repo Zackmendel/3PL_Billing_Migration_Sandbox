@@ -1,0 +1,1120 @@
+{
+  "export_metadata": {
+    "export_id": "EXP-WMS-202610-SAMPLE50",
+    "generated_at_utc": "2026-11-01T08:00:00Z",
+    "billing_period": "2026-10",
+    "source_file": "warehouse_activity_logs.csv",
+    "record_count": 50,
+    "included_qa_fixtures": {
+      "duplicate_scan_event_ids": [
+        "EVT-DUP-04",
+        "EVT-DUP-02"
+      ],
+      "uom_anomaly_event_ids": [
+        "EVT-02384"
+      ]
+    }
+  },
+  "events": [
+    {
+      "event_id": "EVT-00003",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10001",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-HDY-NVY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00004",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10001",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00013",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10006",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00014",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10006",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00063",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10031",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-JOG-GRY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00064",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10031",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00213",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10106",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00214",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10106",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00219",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10109",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-HDY-NVY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00220",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10109",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00245",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10122",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-CAP-WHT"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00246",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10122",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00265",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10132",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00266",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10132",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00275",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10137",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-JOG-GRY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00276",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10137",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00291",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10145",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00292",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10145",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00295",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10147",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00296",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10147",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00301",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10150",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00302",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10150",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00333",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10166",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-CAP-WHT"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00334",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10166",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00379",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10189",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00380",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10189",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00403",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10201",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-HDY-NVY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00404",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10201",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00459",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10229",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00460",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10229",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00465",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10232",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00466",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10232",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00479",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10239",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-JOG-GRY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00480",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10239",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00537",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10268",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-JOG-GRY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00538",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10268",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00561",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10280",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-JOG-GRY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00562",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10280",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00721",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10360",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-CAP-WHT"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00722",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10360",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-00823",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10411",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-HDY-NVY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-00824",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10411",
+        "channel": "D2C",
+        "activity_type": "Poly_Mailer",
+        "sku_id": "SUP-POLY-MD"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "mailer"
+      }
+    },
+    {
+      "event_id": "EVT-01802",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10001",
+        "channel": "D2C",
+        "activity_type": "Pick_Extra_Unit",
+        "sku_id": "APX-HDY-NVY"
+      },
+      "measurement": {
+        "quantity": 3,
+        "unit_of_measure": "unit"
+      }
+    },
+    {
+      "event_id": "EVT-01807",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10006",
+        "channel": "D2C",
+        "activity_type": "Pick_Extra_Unit",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 5,
+        "unit_of_measure": "unit"
+      }
+    },
+    {
+      "event_id": "EVT-01832",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10031",
+        "channel": "D2C",
+        "activity_type": "Pick_Extra_Unit",
+        "sku_id": "APX-JOG-GRY"
+      },
+      "measurement": {
+        "quantity": 4,
+        "unit_of_measure": "unit"
+      }
+    },
+    {
+      "event_id": "EVT-01907",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10106",
+        "channel": "D2C",
+        "activity_type": "Pick_Extra_Unit",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 5,
+        "unit_of_measure": "unit"
+      }
+    },
+    {
+      "event_id": "EVT-01910",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "NV-LAS",
+        "facility_name": "Las Vegas Fulfillment Center",
+        "state": "NV",
+        "timezone": "America/Los_Angeles"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10109",
+        "channel": "D2C",
+        "activity_type": "Pick_Extra_Unit",
+        "sku_id": "APX-HDY-NVY"
+      },
+      "measurement": {
+        "quantity": 6,
+        "unit_of_measure": "unit"
+      }
+    },
+    {
+      "event_id": "EVT-DUP-04",
+      "event_date": "2026-10-01",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10006",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-TEE-BLK"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-DUP-02",
+      "event_date": "2026-10-04",
+      "client_id": "BRAND_A",
+      "source_system": "WMS_SCAN",
+      "location": {
+        "warehouse_code": "PA-LAN",
+        "facility_name": "Lancaster Fulfillment Center",
+        "state": "PA",
+        "timezone": "America/New_York"
+      },
+      "order_details": {
+        "order_id": "ORD-A-10002",
+        "channel": "D2C",
+        "activity_type": "Pick_Pack_Base",
+        "sku_id": "APX-JOG-GRY"
+      },
+      "measurement": {
+        "quantity": 1,
+        "unit_of_measure": "order"
+      }
+    },
+    {
+      "event_id": "EVT-02384",
+      "event_date": "2026-10-18",
+      "client_id": "BRAND_B",
+      "source_system": "MANUAL_OPS_LOG",
+      "location": {
+        "warehouse_code": "TX-DAL",
+        "facility_name": "Dallas Fulfillment Center",
+        "state": "TX",
+        "timezone": "America/Chicago"
+      },
+      "order_details": {
+        "order_id": "ASN-B-999",
+        "channel": "B2B",
+        "activity_type": "B2B_Pallet_Receiving",
+        "sku_id": "LUM-LAMP-01"
+      },
+      "measurement": {
+        "quantity": 240,
+        "unit_of_measure": "unit"
+      }
+    }
+  ]
+}
