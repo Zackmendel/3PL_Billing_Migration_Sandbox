@@ -1,0 +1,28 @@
+rule_id,client_id,warehouse_code,revenue_bucket,activity_type,billing_unit,tier_min,tier_max,rate_usd,minimum_charge_usd,effective_start_date,effective_end_date,contract_clause_ref,Audit Note / Planted Quirk
+R-001,BRAND_A,PA-LAN,Operations,Pick_Pack_Base,per_order,1,999999,$2.50,$0.00,2026-01-01,NULL,MSA-A §3.1,Overlap: Missing 2026-10-14 end date
+R-002,BRAND_A,PA-LAN,Operations,Pick_Pack_Base,per_order,1,999999,$2.25,$0.00,2026-10-15,NULL,AMD-A4 §1.1,Q4 rate reduction effective Oct 15
+R-003,BRAND_A,NV-LAS,Operations,Pick_Pack_Base,per_order,1,999999,$2.50,$0.00,2026-01-01,NULL,MSA-A §3.1,Overlap: Missing 2026-10-14 end date
+R-004,BRAND_A,NV-LAS,Operations,Pick_Pack_Base,per_order,1,999999,$2.25,$0.00,2026-10-15,NULL,AMD-A4 §1.1,Q4 rate reduction effective Oct 15
+R-005,BRAND_A,ALL,Operations,Pick_Extra_Unit,per_extra_unit,1,3,$0.45,$0.00,2026-01-01,NULL,MSA-A §3.2,Tier Gap: Leaves 4 units undefined
+R-006,BRAND_A,ALL,Operations,Pick_Extra_Unit,per_extra_unit,5,999999,$0.35,$0.00,2026-01-01,NULL,MSA-A §3.2,Tier Gap: Starts at 5 instead of 4
+R-007,BRAND_A,ALL,Operations,Returns_Processing,per_order,1,999999,$3.00,$0.00,2026-01-01,NULL,MSA-A §3.4,Standard RMA inspection & restock
+R-008,BRAND_A,ALL,Storage,Bin_Storage,per_bin_day,1,999999,$0.18,$0.00,2026-01-01,NULL,MSA-A §4.1,Daily apparel bin storage
+R-009,BRAND_A,ALL,Supplies,Poly_Mailer,per_mailer,1,999999,$0.28,$0.00,2026-01-01,NULL,MSA-A §5.1,D2C apparel poly mailer
+R-010,BRAND_A,ALL,Account_Mgmt,Dedicated_AM_Retainer,flat_monthly,1,1,$750.00,$750.00,2026-01-01,NULL,MSA-A §6.1,Flat monthly brand retainer
+R-011,BRAND_A,ALL,IT_Charges,WMS_Portal_Access,flat_monthly,1,1,$150.00,$150.00,2026-01-01,NULL,MSA-A §7.1,Monthly WMS portal fee
+R-012,BRAND_B,ALL,Operations,B2B_Pallet_Receiving,per_pallet,1,999999,$18.00,$0.00,2026-01-01,NULL,MSA-B §3.1,Tests UOM mismatch (240 units vs 10 plts)
+R-013,BRAND_B,ALL,Operations,Pick_Pack_Base,per_order,1,999999,$3.10,$0.00,2026-01-01,NULL,MSA-B §3.2,Mixed D2C/B2B base order pick
+R-014,BRAND_B,ALL,Operations,Custom_Kitting_VAS,per_kit,1,999999,$1.75,$0.00,2026-01-01,NULL,MSA-B §3.5,Value-added bundle assembly
+R-015,BRAND_B,PA-LAN,Storage,Pallet_Storage,per_pallet_day,1,999999,$0.65,"$1,200.00",2026-01-01,NULL,MSA-B §4.2,"Exceeds $1,200 floor in PA-LAN"
+R-016,BRAND_B,TX-DAL,Storage,Pallet_Storage,per_pallet_day,1,999999,$0.65,"$1,200.00",2026-01-01,NULL,MSA-B §4.2,Floor Test: Actual usage = $940
+R-017,BRAND_B,ALL,Supplies,Corrugated_Box_LG,per_box,1,999999,$1.45,$0.00,2026-01-01,NULL,MSA-B §5.1,Heavy home-goods carton
+R-018,BRAND_B,ALL,Account_Mgmt,Dedicated_AM_Retainer,flat_monthly,1,1,"$1,000.00","$1,000.00",2026-01-01,NULL,MSA-B §6.1,Higher retainer for B2B + VAS complexity
+R-019,BRAND_B,ALL,IT_Charges,WMS_Portal_Access,flat_monthly,1,1,$150.00,$150.00,2026-01-01,NULL,MSA-B §7.1,Active IT portal fee
+R-020,BRAND_B,ALL,IT_Charges,WMS_Portal_Access,flat_monthly,1,1,$150.00,$150.00,2026-01-01,NULL,MSA-B §7.1,Duplicate Rule: Exact duplicate of R-019
+R-021,BRAND_C,ALL,Operations,Subscription_Kitting,per_kit,1,999999,$1.20,$0.00,2026-01-01,NULL,MSA-C §3.1,Monthly coffee subscription box assembly
+R-022,BRAND_C,ALL,Storage,Pallet_Storage,per_pallet_day,1,999999,$0.60,$500.00,2026-01-01,NULL,MSA-C §4.1,Climate-controlled pallet storage
+R-023,BRAND_C,ALL,Supplies,Corrugated_Box_SM,per_box,1,999999,$0.65,$0.00,2026-01-01,NULL,MSA-C §5.1,2-bag subscription mailer box (box_sm)
+R-024,BRAND_C,ALL,Supplies,Corrugated_Box_MD,per_box,1,999999,$0.95,$0.00,2026-01-01,NULL,MSA-C §5.2,4-bag subscription mailer box (box_md)
+R-025,BRAND_C,ALL,Account_Mgmt,Dedicated_AM_Retainer,flat_monthly,1,1,$600.00,$600.00,2026-01-01,NULL,MSA-C §6.1,Standard subscription account retainer
+R-026,BRAND_C,ALL,IT_Charges,EDI_API_Integration_Fee,flat_monthly,1,1,$250.00,$250.00,2026-01-01,NULL,MSA-C §7.2,Recurring subscription platform EDI sync
+(MISSING),BRAND_C,TX-DAL / NV-LAS,Operations,Custom_Promo_Sticker,per_unit,—,—,UNPRICED,—,—,—,NONE,"Contract Gap: 420 events logged, $0 billed"
