@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>3PL Billing Logic Inventory &amp; QA Protocol</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.5in 0.55in;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.4;
+      color: #1f2937;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 16pt;
+      color: #0f172a;
+      border-bottom: 2px solid #2563eb;
+      padding-bottom: 6px;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-size: 12pt;
+      color: #1e3a8a;
+      margin-top: 16px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 3px;
+    }
+    h3 {
+      font-size: 10pt;
+      color: #0f172a;
+      margin-top: 10px;
+      margin-bottom: 4px;
+    }
+    p {
+      margin: 4px 0 8px 0;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #e2e8f0;
+      margin: 10px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 8.2pt;
+      background: #f1f5f9;
+      padding: 1px 3px;
+      border-radius: 3px;
+      color: #0f172a;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 12px 0;
+      font-size: 8.2pt;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 4px 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      font-weight: 600;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+    ul {
+      margin: 4px 0 8px 0;
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 3px;
+    }
+    @media print {
+      body {
+        max-width: none;
+        padding: 0;
+      }
+      h2:nth-of-type(2) {
+        page-break-before: always;
+      }
+      tr, li {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">3PL Billing Logic Inventory &amp; QA Protocol</h1>
+</header>
+<h1 id="pl-billing-logic-inventory-portal-migration-qa-protocol">3PL
+Billing Logic Inventory &amp; Portal Migration QA Protocol</h1>
+<p><strong>Migration Batch:</strong> <code>OCT_2026_SANDBOX</code> |
+<strong>Clients:</strong> <code>BRAND_A</code> (Apex Athletics),
+<code>BRAND_B</code> (Lumina Home), <code>BRAND_C</code> (TerraBrew
+Coffee)<br />
+<strong>Fulfillment Network:</strong> <code>PA-LAN</code> (EST),
+<code>NV-LAS</code> (PST), <code>TX-DAL</code> (CST) |
+<strong>Audience:</strong> Billing Coordinators, Finance Controllers,
+Account Management</p>
+<hr />
+<h2 id="billing-logic-inventory">1. Billing Logic Inventory</h2>
+<p>This table is the single source of truth mapping all 14 active
+billable activities across the 5 revenue buckets to their upstream
+source systems, governing contract clauses, and known migration edge
+cases.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Revenue Bucket</th>
+<th style="text-align: left;">Billable Activity</th>
+<th style="text-align: left;">Measurement Unit</th>
+<th style="text-align: left;">Source System / Table</th>
+<th style="text-align: left;">Governing Contract Clause</th>
+<th style="text-align: left;">Known Edge Cases / Migration Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Operations</strong></td>
+<td style="text-align: left;"><code>Pick_Pack_Base</code></td>
+<td style="text-align: left;"><code>per_order</code></td>
+<td style="text-align: left;"><code>WMS_SCAN</code>
+(<code>warehouse_activity_logs</code>)</td>
+<td style="text-align: left;">MSA-A §3.1, AMD-A4 §1.1, MSA-B §3.2</td>
+<td style="text-align: left;">Mid-month Q4 rate cut (<code>$2.50</code>
+→ <code>$2.25</code> eff. <code>2026-10-15</code>) for
+<code>BRAND_A</code>; <code>R-001</code>/<code>R-003</code> closed
+<code>2026-10-14</code> (<code>ERR-01</code>); 5 duplicate scans
+suppressed (<code>ERR-03</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Operations</strong></td>
+<td style="text-align: left;"><code>Pick_Extra_Unit</code></td>
+<td style="text-align: left;"><code>per_extra_unit</code></td>
+<td style="text-align: left;"><code>WMS_SCAN</code>
+(<code>warehouse_activity_logs</code>)</td>
+<td style="text-align: left;">MSA-A §3.2</td>
+<td style="text-align: left;">Tier gap at <code>qty = 4</code>
+(<code>1–3</code> vs <code>5+</code>); patched to <code>4+</code> in
+sandbox (<code>R-005+R-006</code>), pending AM written addendum
+(<code>ERR-02</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Operations</strong></td>
+<td style="text-align: left;"><code>Returns_Processing</code></td>
+<td style="text-align: left;"><code>per_order</code></td>
+<td style="text-align: left;"><code>WMS_SCAN</code>
+(<code>warehouse_activity_logs</code>)</td>
+<td style="text-align: left;">MSA-A §3.4</td>
+<td style="text-align: left;">Standard RMA inspection &amp; restock
+(<code>$3.00/order</code>) across <code>ALL</code> warehouses</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Operations</strong></td>
+<td style="text-align: left;"><code>B2B_Pallet_Receiving</code></td>
+<td style="text-align: left;"><code>per_pallet</code></td>
+<td style="text-align: left;"><code>MANUAL_OPS_LOG</code> /
+<code>WMS_SCAN</code></td>
+<td style="text-align: left;">MSA-B §3.1</td>
+<td style="text-align: left;">UOM ingestion anomaly in
+<code>TX-DAL</code>: <code>240 units</code> logged instead of
+<code>10 pallets</code> (<code>24 units/pallet</code>)
+(<code>ERR-06</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Operations</strong></td>
+<td style="text-align: left;"><code>Custom_Kitting_VAS</code></td>
+<td style="text-align: left;"><code>per_kit</code></td>
+<td style="text-align: left;"><code>MANUAL_OPS_LOG</code> /
+<code>WMS_SCAN</code></td>
+<td style="text-align: left;">MSA-B §3.5</td>
+<td style="text-align: left;">Value-added bundle assembly
+(<code>$1.75/kit</code>) across <code>ALL</code> warehouses</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Operations</strong></td>
+<td style="text-align: left;"><code>Subscription_Kitting</code></td>
+<td style="text-align: left;"><code>per_kit</code></td>
+<td style="text-align: left;"><code>WMS_SCAN</code>
+(<code>warehouse_activity_logs</code>)</td>
+<td style="text-align: left;">MSA-C §3.1</td>
+<td style="text-align: left;">Monthly coffee subscription box assembly
+(<code>$1.20/kit</code>) across <code>ALL</code> warehouses</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Operations</strong></td>
+<td style="text-align: left;"><code>Custom_Promo_Sticker</code></td>
+<td style="text-align: left;"><code>per_unit</code></td>
+<td style="text-align: left;"><code>MANUAL_OPS_LOG</code></td>
+<td style="text-align: left;"><strong>None (Contract Gap)</strong></td>
+<td style="text-align: left;">420 events logged for <code>BRAND_C</code>
+(<code>TX-DAL</code>/<code>NV-LAS</code>) at <code>$0.00</code> rate;
+quarantined &amp; escalated to AM (<code>ERR-07</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Storage</strong></td>
+<td style="text-align: left;"><code>Pallet_Storage</code></td>
+<td style="text-align: left;"><code>per_pallet_day</code></td>
+<td style="text-align: left;"><code>INVENTORY_SNAPSHOT</code></td>
+<td style="text-align: left;">MSA-B §4.2, MSA-C §4.1</td>
+<td style="text-align: left;">Per-warehouse monthly minimum floor:
+<code>$1,200</code> (<code>BRAND_B</code> — <code>TX-DAL</code> actual
+<code>$940</code> requires <code>+$260</code> top-up,
+<code>ERR-04</code>); <code>$500</code> (<code>BRAND_C</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Storage</strong></td>
+<td style="text-align: left;"><code>Bin_Storage</code></td>
+<td style="text-align: left;"><code>per_bin_day</code></td>
+<td style="text-align: left;"><code>INVENTORY_SNAPSHOT</code></td>
+<td style="text-align: left;">MSA-A §4.1</td>
+<td style="text-align: left;">Daily apparel bin storage
+(<code>$0.18/bin-day</code>) across <code>ALL</code> warehouses; no
+minimum floor</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Supplies</strong></td>
+<td style="text-align: left;"><code>Poly_Mailer</code></td>
+<td style="text-align: left;"><code>per_mailer</code></td>
+<td style="text-align: left;"><code>WMS_SCAN</code>
+(<code>warehouse_activity_logs</code>)</td>
+<td style="text-align: left;">MSA-A §5.1</td>
+<td style="text-align: left;">1:1 consumption mapping to outbound D2C
+apparel orders (<code>$0.28/mailer</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Supplies</strong></td>
+<td style="text-align: left;"><code>Corrugated_Box_SM</code> /
+<code>MD</code> / <code>LG</code></td>
+<td style="text-align: left;"><code>per_box</code></td>
+<td style="text-align: left;"><code>WMS_SCAN</code>
+(<code>warehouse_activity_logs</code>)</td>
+<td style="text-align: left;">MSA-B §5.1, MSA-C §5.1–5.2</td>
+<td style="text-align: left;">1:1 consumption mapping to outbound parcel
+shipments (<code>SM $0.65</code>, <code>MD $0.95</code>,
+<code>LG $1.45</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Account_Mgmt</strong></td>
+<td style="text-align: left;"><code>Dedicated_AM_Retainer</code></td>
+<td style="text-align: left;"><code>flat_monthly</code></td>
+<td style="text-align: left;">Billing Schedule</td>
+<td style="text-align: left;">MSA-A §6.1, MSA-B §6.1, MSA-C §6.1</td>
+<td style="text-align: left;">Recurring monthly retainer
+(<code>BRAND_A $750</code>, <code>BRAND_B $1,000</code>,
+<code>BRAND_C $600</code>) billed at month-end close</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>IT_Charges</strong></td>
+<td style="text-align: left;"><code>WMS_Portal_Access</code></td>
+<td style="text-align: left;"><code>flat_monthly</code></td>
+<td style="text-align: left;">Billing Schedule</td>
+<td style="text-align: left;">MSA-A §7.1, MSA-B §7.1</td>
+<td style="text-align: left;"><code>$150/month</code>; duplicate rule
+<code>R-020</code> deprecated for <code>BRAND_B</code> to prevent
+<code>$300</code> double-billing (<code>ERR-05</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>IT_Charges</strong></td>
+<td style="text-align: left;"><code>EDI_API_Integration_Fee</code></td>
+<td style="text-align: left;"><code>flat_monthly</code></td>
+<td style="text-align: left;">Billing Schedule</td>
+<td style="text-align: left;">MSA-C §7.2</td>
+<td style="text-align: left;">Recurring monthly subscription platform
+EDI sync fee (<code>$250/month</code>)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="pre--post-migration-qa-testing-protocol">2. Pre- &amp;
+Post-Migration QA Testing Protocol</h2>
+<p>Cutover from the legacy billing engine to the new portal follows a
+strict 3-phase governance gate. No blind cutovers are permitted.</p>
+<h3 id="phase-1-pre-migration-data-hygiene-rule-sign-off">Phase 1:
+Pre-Migration Data Hygiene &amp; Rule Sign-Off</h3>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Rate Card
+Deduplication:</strong> Enforce unique composite key on
+<code>(client_id, warehouse_code, activity_type, effective_start_date)</code>
+and deprecate exact duplicates (e.g., <code>R-020</code>).</label></li>
+<li><label><input type="checkbox" /><strong>Date-Window
+Closure:</strong> Populate <code>effective_end_date</code> on all
+superseded rules (<code>R-001</code> and <code>R-003</code> closed on
+<code>2026-10-14</code> prior to <code>2026-10-15</code> Q4 rate
+reduction) and verify inclusive <code>BETWEEN</code>
+matching.</label></li>
+<li><label><input type="checkbox" /><strong>Commercial Escalation &amp;
+Sign-Off:</strong> Obtain written sign-off from <strong>Account
+Management</strong> and <strong>Finance</strong> on open contract
+ambiguities—specifically <code>ERR-02</code> (<code>BRAND_A</code>
+4-unit tier boundary) and <code>ERR-07</code> (<code>BRAND_C</code> 420
+unpriced <code>Custom_Promo_Sticker</code> events)—prior to production
+import.</label></li>
+<li><label><input type="checkbox" /><strong>Ingestion
+Guardrails:</strong> Confirm automated UOM sanity checks
+(<code>B2B_Pallet_Receiving</code> unit-to-pallet conversion) and
+duplicate scan idempotency keys (<code>order_id + activity_type</code>)
+are active in the WMS ingestion pipeline.</label></li>
+</ul>
+<h3 id="phase-2-parallel-run-user-acceptance-testing-uat">Phase 2:
+Parallel Run / User Acceptance Testing (UAT)</h3>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Full Historical Parallel
+Run:</strong> Execute 1 complete billing cycle (<strong>October
+2026</strong>, ~3,475 events across <code>PA-LAN</code>,
+<code>NV-LAS</code>, and <code>TX-DAL</code>) through the new portal
+rules engine using <code>portal_rate_rules.json</code> and
+<code>portal_test_fixtures.csv</code>.</label></li>
+<li><label><input type="checkbox" /><strong>Line-by-Line
+Reconciliation:</strong> Reconcile simulated portal output against both
+<code>legacy_invoices_oct2026.csv</code> and the validated Excel
+<code>04_Invoice_Reconciliation</code> baseline
+(<code>Expected_Contract_USD</code>).</label></li>
+<li><label><input type="checkbox" /><strong>Regression Test Suite
+(<code>TC-PORTAL-01</code> – <code>TC-PORTAL-07</code>):</strong> Pass
+all 7 deterministic test cases:</label>
+<ul>
+<li><code>TC-PORTAL-01</code> (<code>ERR-01</code>): Mid-month rate
+cutoff on <code>2026-10-14</code> vs. <code>2026-10-15</code>
+(<code>BRAND_A</code> <code>Pick_Pack_Base</code>).</li>
+<li><code>TC-PORTAL-02</code> (<code>ERR-02</code>): Extra-unit tier
+boundary coverage at <code>qty = 4</code>
+(<code>R-005+R-006</code>).</li>
+<li><code>TC-PORTAL-03</code> (<code>ERR-03</code>): Duplicate
+<code>WMS_SCAN</code> suppression (5 duplicate <code>BRAND_A</code>
+events).</li>
+<li><code>TC-PORTAL-04</code> (<code>ERR-04</code>): Per-warehouse
+monthly storage minimum floor (<code>BRAND_B</code> <code>TX-DAL</code>
+<code>$940</code> → <code>$1,200</code>).</li>
+<li><code>TC-PORTAL-05</code> (<code>ERR-05</code>): Duplicate IT fee
+suppression (<code>BRAND_B</code> <code>WMS_Portal_Access</code>
+<code>$150</code>, not <code>$300</code>).</li>
+<li><code>TC-PORTAL-06</code> (<code>ERR-06</code>): UOM conversion
+guardrail (<code>EVT-02384</code>: <code>240 units</code> →
+<code>10 pallets</code>).</li>
+<li><code>TC-PORTAL-07</code> (<code>ERR-07</code>): Unpriced activity
+quarantine &amp; alert (<code>BRAND_C</code> 420
+<code>Custom_Promo_Sticker</code> events).</li>
+</ul></li>
+</ul>
+<h3 id="phase-3-go-live-sign-off-month-end-close-readiness">Phase 3:
+Go-Live Sign-Off &amp; Month-End Close Readiness</h3>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Tolerance Threshold (Go /
+No-Go):</strong> <strong><code>$0.00</code> variance</strong> on rate
+calculation math and contractual minimum floors (automated
+<code>assert</code> tolerance <code>&lt;= $0.01</code> for rounding).
+Any operational quantity adjustment (UOM override or credit memo)
+requires a documented audit trail.</label></li>
+<li><label><input type="checkbox" /><strong>Billing Team SOP
+Handoff:</strong> Train Billing Coordinators on exception
+queues—specifically triaging quarantined unpriced activities
+(<code>UNPRICED_CONTRACT_GAP</code>) and flagged UOM anomalies before
+invoice generation.</label></li>
+<li><label><input type="checkbox" /><strong>Month-End Close
+Checklist:</strong> Enforce Day-1 activity freeze, execute automated
+Python (<code>migrate_and_validate_rules.py</code>) and SQL
+(<code>reconcile_billing.sql</code>) reconciliation checks, secure
+Finance Controller sign-off, and archive the monthly reconciliation
+workbook.</label></li>
+</ul>
+</body>
+</html>
