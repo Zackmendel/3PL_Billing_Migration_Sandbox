@@ -1,0 +1,50 @@
+event_id,event_date,client_id,warehouse_code,facility_name,state,timezone,order_id,channel,activity_type,sku_id,quantity,unit_of_measure,source_system
+EVT-00003,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10001,D2C,Pick_Pack_Base,APX-HDY-NVY,1,order,WMS_SCAN
+EVT-00004,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10001,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00013,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10006,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00014,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10006,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00063,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10031,D2C,Pick_Pack_Base,APX-JOG-GRY,1,order,WMS_SCAN
+EVT-00064,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10031,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00213,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10106,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00214,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10106,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00219,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10109,D2C,Pick_Pack_Base,APX-HDY-NVY,1,order,WMS_SCAN
+EVT-00220,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10109,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00245,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10122,D2C,Pick_Pack_Base,APX-CAP-WHT,1,order,WMS_SCAN
+EVT-00246,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10122,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00265,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10132,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00266,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10132,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00275,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10137,D2C,Pick_Pack_Base,APX-JOG-GRY,1,order,WMS_SCAN
+EVT-00276,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10137,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00291,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10145,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00292,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10145,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00295,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10147,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00296,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10147,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00301,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10150,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00302,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10150,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00333,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10166,D2C,Pick_Pack_Base,APX-CAP-WHT,1,order,WMS_SCAN
+EVT-00334,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10166,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00379,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10189,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00380,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10189,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00403,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10201,D2C,Pick_Pack_Base,APX-HDY-NVY,1,order,WMS_SCAN
+EVT-00404,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10201,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00459,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10229,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00460,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10229,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00465,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10232,D2C,Pick_Pack_Base,APX-TEE-BLK,1,order,WMS_SCAN
+EVT-00466,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10232,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00479,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10239,D2C,Pick_Pack_Base,APX-JOG-GRY,1,order,WMS_SCAN
+EVT-00480,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10239,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00537,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10268,D2C,Pick_Pack_Base,APX-JOG-GRY,1,order,WMS_SCAN
+EVT-00538,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10268,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00561,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10280,D2C,Pick_Pack_Base,APX-JOG-GRY,1,order,WMS_SCAN
+EVT-00562,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10280,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00721,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10360,D2C,Pick_Pack_Base,APX-CAP-WHT,1,order,WMS_SCAN
+EVT-00722,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10360,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-00823,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10411,D2C,Pick_Pack_Base,APX-HDY-NVY,1,order,WMS_SCAN
+EVT-00824,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10411,D2C,Poly_Mailer,SUP-POLY-MD,1,mailer,WMS_SCAN
+EVT-01802,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10001,D2C,Pick_Extra_Unit,APX-HDY-NVY,3,unit,WMS_SCAN
+EVT-01807,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10006,D2C,Pick_Extra_Unit,APX-TEE-BLK,5,unit,WMS_SCAN
+EVT-01832,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10031,D2C,Pick_Extra_Unit,APX-JOG-GRY,4,unit,WMS_SCAN
+EVT-01907,2026-10-01,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10106,D2C,Pick_Extra_Unit,APX-TEE-BLK,5,unit,WMS_SCAN
+EVT-01910,2026-10-01,BRAND_A,NV-LAS,Las Vegas Fulfillment Center,NV,America/Los_Angeles,ORD-A-10109,D2C,Pick_Extra_Unit,APX-HDY-NVY,6,unit,WMS_SCAN
+EVT-DUP-02,2026-10-04,BRAND_A,PA-LAN,Lancaster Fulfillment Center,PA,America/New_York,ORD-A-10002,D2C,Pick_Pack_Base,APX-JOG-GRY,1,order,WMS_SCAN
+EVT-02384,2026-10-18,BRAND_B,TX-DAL,Dallas Fulfillment Center,TX,America/Chicago,ASN-B-999,B2B,B2B_Pallet_Receiving,LUM-LAMP-01,10,pallet,MANUAL_OPS_LOG

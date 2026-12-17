@@ -1,0 +1,539 @@
+{
+  "schema_version": "1.0.0",
+  "migration_batch": "OCT_2026_SANDBOX",
+  "rules": [
+    {
+      "portal_rule_id": "PR-BRAND_A-PA-LAN-PICK_PACK_BASE-01",
+      "legacy_rule_id": "R-001",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "PA-LAN",
+      "priority": 10,
+      "revenue_bucket": "Operations",
+      "activity_type": "Pick_Pack_Base",
+      "billing_unit": "per_order",
+      "effective_start": "2026-01-01",
+      "effective_end": "2026-10-14",
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 2.5
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-A §3.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-PA-LAN-PICK_PACK_BASE-02",
+      "legacy_rule_id": "R-002",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "PA-LAN",
+      "priority": 10,
+      "revenue_bucket": "Operations",
+      "activity_type": "Pick_Pack_Base",
+      "billing_unit": "per_order",
+      "effective_start": "2026-10-15",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 2.25
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "AMD-A4 §1.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-NV-LAS-PICK_PACK_BASE-01",
+      "legacy_rule_id": "R-003",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "NV-LAS",
+      "priority": 10,
+      "revenue_bucket": "Operations",
+      "activity_type": "Pick_Pack_Base",
+      "billing_unit": "per_order",
+      "effective_start": "2026-01-01",
+      "effective_end": "2026-10-14",
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 2.5
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-A §3.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-NV-LAS-PICK_PACK_BASE-02",
+      "legacy_rule_id": "R-004",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "NV-LAS",
+      "priority": 10,
+      "revenue_bucket": "Operations",
+      "activity_type": "Pick_Pack_Base",
+      "billing_unit": "per_order",
+      "effective_start": "2026-10-15",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 2.25
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "AMD-A4 §1.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-ALL-PICK_EXTRA_UNIT-01",
+      "legacy_rule_id": "R-005+R-006",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Operations",
+      "activity_type": "Pick_Extra_Unit",
+      "billing_unit": "per_extra_unit",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "tiered_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 3,
+          "rate_usd": 0.45
+        },
+        {
+          "min_qty": 4,
+          "max_qty": 999999,
+          "rate_usd": 0.35
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-A §3.2"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-ALL-RETURNS_PROCESSING-01",
+      "legacy_rule_id": "R-007",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Operations",
+      "activity_type": "Returns_Processing",
+      "billing_unit": "per_order",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 3.0
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-A §3.4"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-ALL-BIN_STORAGE-01",
+      "legacy_rule_id": "R-008",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Storage",
+      "activity_type": "Bin_Storage",
+      "billing_unit": "per_bin_day",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 0.18
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-A §4.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-ALL-POLY_MAILER-01",
+      "legacy_rule_id": "R-009",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Supplies",
+      "activity_type": "Poly_Mailer",
+      "billing_unit": "per_mailer",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 0.28
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-A §5.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-ALL-DEDICATED_AM_RETAINER-01",
+      "legacy_rule_id": "R-010",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Account_Mgmt",
+      "activity_type": "Dedicated_AM_Retainer",
+      "billing_unit": "flat_monthly",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_monthly",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 1,
+          "rate_usd": 750.0
+        }
+      ],
+      "minimum_monthly_charge_usd": 750.0,
+      "contract_clause_ref": "MSA-A §6.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_A-ALL-WMS_PORTAL_ACCESS-01",
+      "legacy_rule_id": "R-011",
+      "client_id": "BRAND_A",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "IT_Charges",
+      "activity_type": "WMS_Portal_Access",
+      "billing_unit": "flat_monthly",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_monthly",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 1,
+          "rate_usd": 150.0
+        }
+      ],
+      "minimum_monthly_charge_usd": 150.0,
+      "contract_clause_ref": "MSA-A §7.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_B-ALL-B2B_PALLET_RECEIVING-01",
+      "legacy_rule_id": "R-012",
+      "client_id": "BRAND_B",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Operations",
+      "activity_type": "B2B_Pallet_Receiving",
+      "billing_unit": "per_pallet",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 18.0
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-B §3.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_B-ALL-PICK_PACK_BASE-01",
+      "legacy_rule_id": "R-013",
+      "client_id": "BRAND_B",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Operations",
+      "activity_type": "Pick_Pack_Base",
+      "billing_unit": "per_order",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 3.1
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-B §3.2"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_B-ALL-CUSTOM_KITTING_VAS-01",
+      "legacy_rule_id": "R-014",
+      "client_id": "BRAND_B",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Operations",
+      "activity_type": "Custom_Kitting_VAS",
+      "billing_unit": "per_kit",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 1.75
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-B §3.5"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_B-PA-LAN-PALLET_STORAGE-01",
+      "legacy_rule_id": "R-015",
+      "client_id": "BRAND_B",
+      "warehouse_scope": "PA-LAN",
+      "priority": 10,
+      "revenue_bucket": "Storage",
+      "activity_type": "Pallet_Storage",
+      "billing_unit": "per_pallet_day",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 0.65
+        }
+      ],
+      "minimum_monthly_charge_usd": 1200.0,
+      "contract_clause_ref": "MSA-B §4.2"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_B-TX-DAL-PALLET_STORAGE-01",
+      "legacy_rule_id": "R-016",
+      "client_id": "BRAND_B",
+      "warehouse_scope": "TX-DAL",
+      "priority": 10,
+      "revenue_bucket": "Storage",
+      "activity_type": "Pallet_Storage",
+      "billing_unit": "per_pallet_day",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 0.65
+        }
+      ],
+      "minimum_monthly_charge_usd": 1200.0,
+      "contract_clause_ref": "MSA-B §4.2"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_B-ALL-CORRUGATED_BOX_LG-01",
+      "legacy_rule_id": "R-017",
+      "client_id": "BRAND_B",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Supplies",
+      "activity_type": "Corrugated_Box_LG",
+      "billing_unit": "per_box",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 1.45
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-B §5.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_B-ALL-DEDICATED_AM_RETAINER-01",
+      "legacy_rule_id": "R-018",
+      "client_id": "BRAND_B",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Account_Mgmt",
+      "activity_type": "Dedicated_AM_Retainer",
+      "billing_unit": "flat_monthly",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_monthly",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 1,
+          "rate_usd": 1000.0
+        }
+      ],
+      "minimum_monthly_charge_usd": 1000.0,
+      "contract_clause_ref": "MSA-B §6.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_B-ALL-WMS_PORTAL_ACCESS-01",
+      "legacy_rule_id": "R-019",
+      "client_id": "BRAND_B",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "IT_Charges",
+      "activity_type": "WMS_Portal_Access",
+      "billing_unit": "flat_monthly",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_monthly",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 1,
+          "rate_usd": 150.0
+        }
+      ],
+      "minimum_monthly_charge_usd": 150.0,
+      "contract_clause_ref": "MSA-B §7.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_C-ALL-SUBSCRIPTION_KITTING-01",
+      "legacy_rule_id": "R-021",
+      "client_id": "BRAND_C",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Operations",
+      "activity_type": "Subscription_Kitting",
+      "billing_unit": "per_kit",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 1.2
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-C §3.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_C-ALL-PALLET_STORAGE-01",
+      "legacy_rule_id": "R-022",
+      "client_id": "BRAND_C",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Storage",
+      "activity_type": "Pallet_Storage",
+      "billing_unit": "per_pallet_day",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 0.6
+        }
+      ],
+      "minimum_monthly_charge_usd": 500.0,
+      "contract_clause_ref": "MSA-C §4.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_C-ALL-CORRUGATED_BOX_SM-01",
+      "legacy_rule_id": "R-023",
+      "client_id": "BRAND_C",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Supplies",
+      "activity_type": "Corrugated_Box_SM",
+      "billing_unit": "per_box",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 0.65
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-C §5.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_C-ALL-CORRUGATED_BOX_MD-01",
+      "legacy_rule_id": "R-024",
+      "client_id": "BRAND_C",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Supplies",
+      "activity_type": "Corrugated_Box_MD",
+      "billing_unit": "per_box",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_unit",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 999999,
+          "rate_usd": 0.95
+        }
+      ],
+      "minimum_monthly_charge_usd": 0.0,
+      "contract_clause_ref": "MSA-C §5.2"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_C-ALL-DEDICATED_AM_RETAINER-01",
+      "legacy_rule_id": "R-025",
+      "client_id": "BRAND_C",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "Account_Mgmt",
+      "activity_type": "Dedicated_AM_Retainer",
+      "billing_unit": "flat_monthly",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_monthly",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 1,
+          "rate_usd": 600.0
+        }
+      ],
+      "minimum_monthly_charge_usd": 600.0,
+      "contract_clause_ref": "MSA-C §6.1"
+    },
+    {
+      "portal_rule_id": "PR-BRAND_C-ALL-EDI_API_INTEGRATION_FEE-01",
+      "legacy_rule_id": "R-026",
+      "client_id": "BRAND_C",
+      "warehouse_scope": "ALL",
+      "priority": 20,
+      "revenue_bucket": "IT_Charges",
+      "activity_type": "EDI_API_Integration_Fee",
+      "billing_unit": "flat_monthly",
+      "effective_start": "2026-01-01",
+      "effective_end": null,
+      "pricing_model": "flat_monthly",
+      "tiers": [
+        {
+          "min_qty": 1,
+          "max_qty": 1,
+          "rate_usd": 250.0
+        }
+      ],
+      "minimum_monthly_charge_usd": 250.0,
+      "contract_clause_ref": "MSA-C §7.2"
+    }
+  ]
+}
